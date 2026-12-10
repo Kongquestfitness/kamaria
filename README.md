@@ -31,7 +31,7 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 | 5 | Seated Preacher Curls | 2 × 6–8 | All the way down, no bouncing. |
 | 6 | Chest Press | 2 × 6–8 | Machine. Push out, control it back. |
 
-## 🔵 Pull: Back & Biceps
+## 🔵 Pull: Back & Triceps
 
 | # | Exercise | Sets × Reps | Tip |
 |---|----------|-------------|-----|
