@@ -27,30 +27,31 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 | 3 | Cable Curls | 2 × 6–8 | Elbows pinned, lower slow. |
 | 4 | Chest Flys | 2 × 6–8 | Slight elbow bend, big stretch. |
 | 5 | Seated Preacher Curls | 2 × 6–8 | All the way down, no bouncing. |
+| 6 | Chest Press | 2 × 6–8 | Machine. Push out, control it back. |
 
 ## 🔵 Pull: Back & Biceps
 
 | # | Exercise | Sets × Reps | Tip |
 |---|----------|-------------|-----|
-| 1 | Lat Pulldown | 3 × 8–10 | Bar to upper chest. Work toward pull-ups. |
-| 2 | Seated Cable Row | 3 × 10–12 | Squeeze your shoulder blades. |
-| 3 | Single-Arm Dumbbell Row | 3 × 10 each | Pull to your hip. |
-| 4 | Face Pulls | 3 × 15 | Elbows high. |
-| 5 | Dumbbell Hammer Curl | 3 × 10–12 | Elbows still. |
-| 6 | 45° Back Extension | 2 × 12–15 | Squeeze your glutes to come up. |
+| 1 | Lat Pulldown | 2 × 6–8 | Bar to upper chest. Work toward pull-ups. |
+| 2 | Seated Cable Row | 2 × 6–8 | Squeeze your shoulder blades. |
+| 3 | Single-Arm Dumbbell Row | 2 × 6–8/side | Pull to your hip. |
+| 4 | Face Pulls | 2 × 6–8 | Elbows high. |
+| 5 | Dumbbell Hammer Curl | 2 × 6–8 | Elbows still. |
+| 6 | 45° Back Extension | 2 × 6–8 | Squeeze your glutes to come up. |
 
 
 ## 🟢 Legs: Glutes, Hamstrings & Quads
 
 | # | Exercise | Sets × Reps | Tip |
 |---|----------|-------------|-----|
-| 1 | Barbell Hip Thrust | 4 × 8–10 | Hold the squeeze 1 sec at the top. |
-| 2 | Squat (Barbell or Goblet) | 3 × 8–10 | At least to parallel. |
-| 3 | Romanian Deadlift | 3 × 8–10 | Hips back, bar close. |
-| 4 | Walking Lunges (Dumbbells) | 3 × 10 each | Long steps. |
-| 5 | Leg Curl (Machine) | 3 × 10–12 | Lower it slowly. |
-| 6 | Hip Abduction (Machine) | 2 × 15–20 | Lean slightly forward. |
-| 7 | Standing Calf Raise | 3 × 12–15 | Pause at the top. |
+| 1 | Barbell Hip Thrust | 2 × 6–8 | Hold the squeeze 1 sec at the top. |
+| 2 | Squat (Barbell or Goblet) | 2 × 6–8 | At least to parallel. |
+| 3 | Romanian Deadlift | 2 × 6–8 | Hips back, bar close. |
+| 4 | Walking Lunges (Dumbbells) | 2 × 6–8/leg | Long steps. |
+| 5 | Leg Curl (Machine) | 2 × 6–8 | Lower it slowly. |
+| 6 | Hip Abduction (Machine) | 2 × 6–8 | Lean slightly forward. |
+| 7 | Standing Calf Raise | 2 × 6–8 | Pause at the top. |
 
 
 ---
