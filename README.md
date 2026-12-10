@@ -23,7 +23,7 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 | # | Exercise | Sets × Reps | Tip |
 |---|----------|-------------|-----|
 | 1 | Incline Smith Machine Press (or incline DB bench press) | 2 × 6–8 | Bench at 30°. Lower slow. |
-| 2 | Cable Lateral Raise | 2 × 6–8 | Lead with the elbow, no swinging. |
+| 2 | Cable Lateral Raise | 2 × 8–10 | Lead with the elbow, no swinging. |
 | 3 | Cable Curls | 2 × 6–8 | Elbows pinned, lower slow. |
 | 4 | Chest Flys | 2 × 6–8 | Slight elbow bend, big stretch. |
 | 5 | Seated Preacher Curls | 2 × 6–8 | All the way down, no bouncing. |
