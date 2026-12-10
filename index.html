@@ -129,6 +129,11 @@
   .key-parts p:last-child{border:0}
   .key-parts b{font-family:var(--display);font-size:22px;color:var(--wine);margin-right:4px}
   @media (max-width:760px){.key-row{grid-template-columns:1fr;gap:6px}}
+  .fail{margin-top:20px;background:var(--wine);color:var(--paper);padding:22px 22px 18px}
+  .fail h3{font-family:var(--display);font-style:italic;font-weight:600;font-size:clamp(34px,5vw,46px);line-height:1;margin-bottom:10px}
+  .fail p{font-size:15.5px;margin:8px 0;max-width:620px}
+  .fail b{font-weight:600}
+  .fail .fine{font-family:var(--serif);font-style:italic;font-size:19px;opacity:.85;border-top:1px solid #f4efe433;padding-top:10px;margin-top:14px}
   footer{display:flex;justify-content:space-between;gap:12px;padding:40px 0 34px;flex-wrap:wrap}
   footer .sig{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--hot)}
 
@@ -201,7 +206,7 @@
       <div class="rule rv"><span class="num">R/03</span><p><strong>Max 3 days in a row,</strong> then take a rest day. Muscle gets built while you recover. Even Lara takes a day off.</p></div>
       <div class="rule rv"><span class="num">R/04</span><p><strong>Warm up every time:</strong> 5 min bike or rower, then 1–2 light sets of the first lift.</p></div>
       <div class="rule rv"><span class="num">R/05</span><p><strong>Beat last time.</strong> Hit the top of the rep range on every set, then add weight next session.</p></div>
-      <div class="rule rv"><span class="num">R/06</span><p><strong>Last 2 reps should be hard.</strong> Leave about one in the tank. Log your weights in your Notes app.</p></div>
+      <div class="rule rv"><span class="num">R/06</span><p><strong>Train to failure. Every set.</strong> Keep going until you physically can't get another clean rep. Log your weights in your Notes app.</p></div>
     </div>
     <div class="key rv">
       <span class="mono">How to read the numbers</span>
@@ -212,6 +217,12 @@
           <p><b>6–8</b> = reps. How many times you lift it each set. Hit at least 6, stop by 8.</p>
           <p><b>Rest</b> = how long you rest between sets.</p>
         </div>
+      </div>
+      <div class="fail">
+        <h3>Why only 2 sets?</h3>
+        <p>Because you're supposed to be training <b>hard</b>. Every set goes to <b>failure</b>, meaning you keep repping until you literally can't do one more with good form. Two sets like that beat five lazy ones.</p>
+        <p><b>Not satisfied, or didn't hit failure?</b> Raise the weight, as long as you're still hitting at least 6 reps. Or just do another set.</p>
+        <p class="fine">Lara doesn't stop at "kinda tired." Neither do you.</p>
       </div>
     </div>
   </section>

@@ -6,6 +6,8 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 
 **How to read the numbers:** `2 × 6–8` = **2 sets** (how many times you do the exercise) of **6–8 reps** (how many times you lift it each set).
 
+**Why only 2 sets?** Because you're supposed to be training hard. Every set goes to failure. Not satisfied, or didn't hit failure? Raise the weight (as long as you're still hitting at least 6 reps), or do another set.
+
 ## How it works
 
 **Push → Pull → Legs → repeat**
@@ -60,7 +62,7 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 
 **Get stronger every week**
 - Once you hit the top of the rep range on every set, add weight next time (+5 lb dumbbells, +5–10 lb barbell/machines).
-- The last 1–2 reps should be hard. Leave about 1 rep in the tank.
+- **Train to failure, every set.** Keep going until you can't get another clean rep.
 - Rest 1–2 min on big lifts, 45–60 sec on smaller ones.
 - Write your weights down in your Notes app.
 
