@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f4a37">
+<title>The Kamria Program · KongQuest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f4efe4;
+    --ink:#16241d;
+    --soft:#5e6660;
+    --rule:#16241d;
+    --hot:#1f4a37;      /* forest green */
+    --wine:#8a2c3b;     /* complementary burgundy */
+    --display:"Cormorant Garamond",Garamond,Georgia,serif;
+    --mono:"Jost",Futura,sans-serif;
+    --serif:"Cormorant Garamond",Georgia,serif;
+    --body:"Jost",Futura,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden}
+  /* paper grain */
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.35;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  ::selection{background:var(--hot);color:var(--paper)}
+  .page{max-width:1080px;margin:0 auto;padding:0 22px}
+  .mono{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase}
+
+  /* ---------- MASTHEAD ---------- */
+  .topbar{display:flex;justify-content:space-between;gap:12px;padding:16px 0 12px;border-bottom:2px solid var(--rule)}
+  .topbar span:nth-child(2){color:var(--wine)}
+  .mast{position:relative;padding:34px 0 30px;border-bottom:2px solid var(--rule)}
+  .mast h1{font-family:var(--display);font-weight:700;text-transform:uppercase;
+    font-size:clamp(66px,14.5vw,178px);line-height:.86;letter-spacing:.005em}
+  .mast h1 .l{display:block;overflow:hidden}
+  .mast h1 .l span{display:block;animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+  .mast h1 .l:nth-child(2) span{animation-delay:.08s}
+  .mast h1 .l:nth-child(3) span{animation-delay:.16s;color:var(--hot);font-style:italic;font-weight:600;text-transform:none}
+  @keyframes rise{from{transform:translateY(100%)}to{transform:none}}
+  .mast .dek{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;margin-top:28px;align-items:end;animation:fade .8s .45s both}
+  .mast .dek p.big{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(26px,3.4vw,36px);line-height:1.15}
+  .mast .dek p.small{color:var(--soft);font-size:15px;max-width:380px;justify-self:end}
+  .stamp{position:absolute;right:0;top:40px;width:128px;height:128px;border:1px solid var(--wine);outline:1px solid var(--wine);outline-offset:4px;border-radius:50%;
+    display:grid;place-items:center;text-align:center;color:var(--wine);transform:rotate(-12deg);animation:stamp .5s .7s both}
+  .stamp b{font-family:var(--display);font-size:40px;line-height:.85;display:block}
+  @keyframes stamp{from{opacity:0;transform:rotate(-12deg) scale(1.6)}to{opacity:1;transform:rotate(-12deg) scale(1)}}
+  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+  /* ---------- TICKER ---------- */
+  .ticker{background:var(--hot);color:var(--paper);overflow:hidden;white-space:nowrap;padding:11px 0;margin:0 -22px}
+  .ticker div{display:inline-block;animation:tick 22s linear infinite;font-family:var(--display);font-weight:600;font-style:italic;
+    font-size:26px;letter-spacing:.02em}
+  .ticker i{color:#d9b8a0;font-size:16px;vertical-align:middle;font-style:normal;margin:0 18px}
+  @keyframes tick{to{transform:translateX(-50%)}}
+
+  /* ---------- HOW IT WORKS ---------- */
+  .sechead{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--rule);padding:56px 0 10px}
+  .sechead h2{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(40px,6vw,64px);line-height:.9}
+  .cycle{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:2px solid var(--rule)}
+  .cycle a{display:block;padding:22px 18px 18px;color:inherit;text-decoration:none;border-right:1px solid var(--rule);position:relative;transition:background .25s}
+  .cycle a:last-child{border-right:0}
+  .cycle a:hover{background:var(--hot);color:var(--paper)}
+  .cycle a .mono{color:var(--wine)}
+  .cycle a:hover .mono{color:#e6c9b4}
+  .cycle a b{display:block;font-family:var(--display);font-weight:700;font-size:clamp(44px,8vw,92px);line-height:.9;text-transform:uppercase;margin-top:6px}
+  .cycle a em{font-family:var(--serif);font-size:16px;color:inherit;opacity:.7}
+  .cycle a::after{content:"→";position:absolute;right:16px;top:18px;font-family:var(--mono);font-size:20px}
+  .cycle a:last-child::after{content:"↻"}
+
+  .rules{display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px;padding:6px 0 0}
+  .rule{display:grid;grid-template-columns:52px 1fr;gap:10px;padding:18px 0;border-bottom:1px solid #12111033}
+  .rule .num{font-family:var(--serif);font-style:italic;font-size:18px;color:var(--wine);padding-top:3px}
+  .rule p{font-size:16px}
+  .rule p strong{font-weight:600}
+
+  /* ---------- DAYS ---------- */
+  .day{padding-top:72px}
+  .day-top{display:grid;grid-template-columns:auto 1fr;gap:0 26px;align-items:end;border-bottom:2px solid var(--rule);padding-bottom:14px}
+  .day-num{font-family:var(--display);font-weight:700;font-size:clamp(110px,20vw,230px);line-height:.72;
+    color:transparent;-webkit-text-stroke:1.5px var(--hot)}
+  .day-top h2{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:clamp(64px,11vw,130px);line-height:.8}
+  .day-top .targets{font-family:var(--serif);font-style:italic;font-weight:500;font-size:22px;margin-top:10px}
+  .day-top .targets span{color:var(--wine)}
+
+  .lifts{list-style:none}
+  .lift{display:grid;grid-template-columns:64px 1fr auto;gap:16px;align-items:baseline;padding:20px 0;border-bottom:1px solid #12111033;transition:padding .25s}
+  .lift:hover{padding-left:10px}
+  .lift:hover .lnum{color:var(--wine)}
+  .lnum{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--soft);transition:color .2s}
+  .lname{font-family:var(--display);font-weight:600;font-size:clamp(26px,3.4vw,34px);line-height:1.05}
+  .lcue{font-size:15px;color:var(--soft);margin-top:6px;max-width:520px}
+  .lsr{font-family:var(--display);font-size:clamp(22px,2.6vw,28px);font-weight:600;color:var(--hot);text-align:right;white-space:nowrap}
+  .lsr small{display:block;font-size:11px;font-weight:400;color:var(--soft);letter-spacing:.08em;text-transform:uppercase}
+
+  .finisher{margin-top:26px;background:var(--hot);color:var(--paper);display:grid;grid-template-columns:200px 1fr;position:relative}
+  .finisher .tag{background:var(--wine);color:var(--paper);padding:18px;font-family:var(--display);font-style:italic;font-weight:600;font-size:36px;line-height:.9}
+  .finisher .tag small{display:block;font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:.08em;margin-top:8px}
+  .finisher ul{list-style:none;padding:16px 20px}
+  .finisher li{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid #ece5d633}
+  .finisher li:last-child{border:0}
+  .finisher li span:last-child{font-family:var(--mono);font-size:14px;color:#ece5d6bb;text-align:right}
+
+  /* ---------- FUEL ---------- */
+  .fuel{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:2px solid var(--rule)}
+  .fuel div{padding:24px 20px 26px;border-right:1px solid var(--rule)}
+  .fuel div:last-child{border-right:0}
+  .fuel h3{font-family:var(--display);font-weight:700;font-size:34px;text-transform:uppercase;line-height:.9;margin:8px 0 12px}
+  .fuel .mono{color:var(--wine)}
+  .fuel ul{list-style:none}
+  .fuel li{padding:6px 0;font-size:15px;border-top:1px dashed #12111040}
+  .fuel .stat{font-family:var(--display);font-weight:600;font-size:68px;line-height:.85;color:var(--hot);display:block;margin:4px 0 8px}
+
+  .mission{margin:46px 0 0;background:var(--hot);color:var(--paper);padding:34px 28px 30px;position:relative}
+  .mission .mono{color:#e2c3ad}
+  .mission .q{font-family:var(--display);font-style:italic;font-weight:600;font-size:clamp(44px,7.5vw,84px);line-height:.95;margin:10px 0 16px}
+  .mission .why{font-size:16px;max-width:600px;opacity:.92}
+  .mission .fine{font-family:var(--serif);font-style:italic;font-size:17px;margin-top:16px;color:#e2c3ad;border-top:1px solid #f4efe433;padding-top:12px}
+  footer{display:flex;justify-content:space-between;gap:12px;padding:40px 0 34px;flex-wrap:wrap}
+  footer .sig{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--hot)}
+
+  /* reveal on scroll */
+  .rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+  @media (max-width:760px){
+    .stamp{display:none}
+    .mast .dek{grid-template-columns:1fr;gap:14px}
+    .mast .dek p.small{justify-self:start}
+    .rules{grid-template-columns:1fr}
+    .cycle a{padding:16px 10px 12px}
+    .cycle a b{font-size:32px}
+    .sechead h2{font-size:38px}
+    .cycle a::after{right:8px;top:12px;font-size:15px}
+    .cycle a em{display:none}
+    .day-top{grid-template-columns:1fr}
+    .day-num{font-size:96px;line-height:.85;margin-bottom:10px}
+    .lift{grid-template-columns:34px 1fr;gap:4px 12px}
+    .lsr{grid-column:2;text-align:left;margin-top:8px}
+    .lsr small{display:inline;margin-left:8px}
+    .finisher{grid-template-columns:1fr}
+    .fuel{grid-template-columns:1fr}
+    .fuel div{border-right:0;border-bottom:1px solid var(--rule)}
+    .fuel div:last-child{border-bottom:0}
+    .topbar span:nth-child(3){display:none}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="topbar mono"><span>KongQuest</span><span>Program 001</span><span>Prepared for Kamria</span></div>
+
+  <header class="mast">
+    <h1><span class="l"><span>The</span></span><span class="l"><span>Kamria</span></span><span class="l"><span>Program.</span></span></h1>
+    <div class="dek">
+      <p class="big">Objective: become Lara Croft. Tomb raiding optional.</p>
+      <p class="small">A Push / Pull / Legs split for the full gym. Four days a week, no fixed schedule. Just show up and do what's next. No excuses, Kamria.</p>
+    </div>
+    <div class="stamp"><div><b>4×</b><span class="mono">per week</span></div></div>
+  </header>
+
+  <div class="ticker" aria-hidden="true"><div>
+    Push<i>✕</i>Pull<i>✕</i>Legs<i>✕</i>Repeat<i>✕</i>Push<i>✕</i>Pull<i>✕</i>Legs<i>✕</i>Repeat<i>✕</i>
+    Push<i>✕</i>Pull<i>✕</i>Legs<i>✕</i>Repeat<i>✕</i>Push<i>✕</i>Pull<i>✕</i>Legs<i>✕</i>Repeat<i>✕</i>
+  </div></div>
+
+  <!-- MISSION -->
+  <section class="mission rv">
+    <span class="mono">The Mission</span>
+    <p class="q">&ldquo;Look like Lara Croft.&rdquo;</p>
+    <p class="why">Her whole thing is strong shoulders, a defined back, real glutes, and enough cardio to outrun a rolling boulder. Which is exactly what this program builds. You already have the form and the work ethic. Now we put the muscle on and take the fat off.</p>
+    <p class="fine">Twin pistols, ponytail and tank top sold separately.</p>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section>
+    <div class="sechead"><h2>The Rotation</h2><span class="mono">How it works</span></div>
+    <nav class="cycle">
+      <a href="#push"><span class="mono">Day 01</span><b>Push</b><em>shoulders, chest, triceps</em></a>
+      <a href="#pull"><span class="mono">Day 02</span><b>Pull</b><em>back &amp; biceps</em></a>
+      <a href="#legs"><span class="mono">Day 03</span><b>Legs</b><em>glutes, hams, quads</em></a>
+    </nav>
+    <div class="rules">
+      <div class="rule rv"><span class="num">R/01</span><p><strong>No set days.</strong> Every time you hit the gym, do the next workout in line. Always pick up where you left off.</p></div>
+      <div class="rule rv"><span class="num">R/02</span><p><strong>Aim for 4 days a week.</strong> 3 or 6 works too. The order matters, not the calendar.</p></div>
+      <div class="rule rv"><span class="num">R/03</span><p><strong>Max 3 days in a row,</strong> then take a rest day. Muscle gets built while you recover. Even Lara takes a day off.</p></div>
+      <div class="rule rv"><span class="num">R/04</span><p><strong>Warm up every time:</strong> 5 min bike or rower, then 1–2 light sets of the first lift.</p></div>
+      <div class="rule rv"><span class="num">R/05</span><p><strong>Beat last time.</strong> Hit the top of the rep range on every set, then add weight next session.</p></div>
+      <div class="rule rv"><span class="num">R/06</span><p><strong>Last 2 reps should be hard.</strong> Leave about one in the tank. Log your weights in your Notes app.</p></div>
+    </div>
+  </section>
+
+  <!-- PUSH -->
+  <section class="day" id="push">
+    <div class="day-top">
+      <div class="day-num">01</div>
+      <div><h2>Push</h2><p class="targets">Shoulders, chest &amp; triceps. <span>Arms strong enough to climb out of any tomb.</span></p></div>
+    </div>
+    <ol class="lifts">
+      <li class="lift rv"><span class="lnum">01</span><div><div class="lname">Incline Dumbbell Press</div><p class="lcue">Bench at 30°. Lower slow, press up and slightly in.</p></div><div class="lsr">3 × 8–10<small>Rest 90s</small></div></li>
+      <li class="lift rv"><span class="lnum">02</span><div><div class="lname">Seated DB Shoulder Press</div><p class="lcue">Ribs down, don't arch your back.</p></div><div class="lsr">3 × 8–10<small>Rest 90s</small></div></li>
+      <li class="lift rv"><span class="lnum">03</span><div><div class="lname">Cable Lateral Raise</div><p class="lcue">Lead with the elbow up to shoulder height. Light weight, no swinging.</p></div><div class="lsr">3 × 12–15<small>Rest 60s</small></div></li>
+      <li class="lift rv"><span class="lnum">04</span><div><div class="lname">Push-Ups</div><p class="lcue">As many clean reps as you can. Body in one straight line.</p></div><div class="lsr">3 × max<small>Rest 60s</small></div></li>
+      <li class="lift rv"><span class="lnum">05</span><div><div class="lname">Rope Triceps Pushdown</div><p class="lcue">Elbows pinned to your sides. Split the rope at the bottom.</p></div><div class="lsr">3 × 10–12<small>Rest 60s</small></div></li>
+      <li class="lift rv"><span class="lnum">06</span><div><div class="lname">Overhead Cable Extension</div><p class="lcue">Face away from the cable and get a full stretch behind your head.</p></div><div class="lsr">2 × 12–15<small>Rest 60s</small></div></li>
+    </ol>
+    <div class="finisher rv">
+      <div class="tag">Finisher<small>Core + conditioning</small></div>
+      <ul>
+        <li><span>Hanging knee raises</span><span>3 × 10–12</span></li>
+        <li><span>Incline treadmill walk, no rails</span><span>10 min</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PULL -->
+  <section class="day" id="pull">
+    <div class="day-top">
+      <div class="day-num">02</div>
+      <div><h2>Pull</h2><p class="targets">Back &amp; biceps. <span>For hauling yourself up ledges. Also the V-shape.</span></p></div>
+    </div>
+    <ol class="lifts">
+      <li class="lift rv"><span class="lnum">01</span><div><div class="lname">Lat Pulldown</div><p class="lcue">Chest up, bar to upper chest. Work toward assisted pull-ups, then real ones.</p></div><div class="lsr">3 × 8–10<small>Rest 90s</small></div></li>
+      <li class="lift rv"><span class="lnum">02</span><div><div class="lname">Seated Cable Row</div><p class="lcue">Squeeze your shoulder blades together. No rocking back.</p></div><div class="lsr">3 × 10–12<small>Rest 90s</small></div></li>
+      <li class="lift rv"><span class="lnum">03</span><div><div class="lname">Single-Arm DB Row</div><p class="lcue">Pull the dumbbell to your hip, not your chest.</p></div><div class="lsr">3 × 10/side<small>Rest 60s</small></div></li>
+      <li class="lift rv"><span class="lnum">04</span><div><div class="lname">Face Pulls</div><p class="lcue">Rope to forehead, elbows high. Good for posture.</p></div><div class="lsr">3 × 15<small>Rest 60s</small></div></li>
+      <li class="lift rv"><span class="lnum">05</span><div><div class="lname">DB Hammer Curl</div><p class="lcue">Palms face each other, elbows still.</p></div><div class="lsr">3 × 10–12<small>Rest 60s</small></div></li>
+      <li class="lift rv"><span class="lnum">06</span><div><div class="lname">45° Back Extension</div><p class="lcue">Squeeze your glutes to come up. Hold a plate once it gets easy.</p></div><div class="lsr">2 × 12–15<small>Rest 60s</small></div></li>
+    </ol>
+    <div class="finisher rv">
+      <div class="tag">Finisher<small>Grip + intervals</small></div>
+      <ul>
+        <li><span>Farmer carries, heavy, walk tall</span><span>3 × 40 m</span></li>
+        <li><span>Rower sprints: 20s all-out (boulder behind you) / 40s easy</span><span>8 rounds</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LEGS -->
+  <section class="day" id="legs">
+    <div class="day-top">
+      <div class="day-num">03</div>
+      <div><h2>Legs</h2><p class="targets">Glutes, hamstrings &amp; quads. <span>The big one. Lara does not skip leg day.</span></p></div>
+    </div>
+    <ol class="lifts">
+      <li class="lift rv"><span class="lnum">01</span><div><div class="lname">Barbell Hip Thrust</div><p class="lcue">Chin tucked, drive through your heels, hold the squeeze 1 sec at the top.</p></div><div class="lsr">4 × 8–10<small>Rest 2m</small></div></li>
+      <li class="lift rv"><span class="lnum">02</span><div><div class="lname">Squat · Barbell or Goblet</div><p class="lcue">Chest up, at least to parallel.</p></div><div class="lsr">3 × 8–10<small>Rest 2m</small></div></li>
+      <li class="lift rv"><span class="lnum">03</span><div><div class="lname">Romanian Deadlift</div><p class="lcue">Push your hips back until you feel a big hamstring stretch. Keep the bar close.</p></div><div class="lsr">3 × 8–10<small>Rest 90s</small></div></li>
+      <li class="lift rv"><span class="lnum">04</span><div><div class="lname">DB Walking Lunges</div><p class="lcue">Long steps for more glute work.</p></div><div class="lsr">3 × 10/leg<small>Rest 90s</small></div></li>
+      <li class="lift rv"><span class="lnum">05</span><div><div class="lname">Leg Curl Machine</div><p class="lcue">Lower it slowly.</p></div><div class="lsr">3 × 10–12<small>Rest 60s</small></div></li>
+      <li class="lift rv"><span class="lnum">06</span><div><div class="lname">Hip Abduction Machine</div><p class="lcue">Lean slightly forward to hit the upper glutes.</p></div><div class="lsr">2 × 15–20<small>Rest 45s</small></div></li>
+      <li class="lift rv"><span class="lnum">07</span><div><div class="lname">Standing Calf Raise</div><p class="lcue">Full stretch at the bottom, pause at the top.</p></div><div class="lsr">3 × 12–15<small>Rest 45s</small></div></li>
+    </ol>
+    <div class="finisher rv">
+      <div class="tag">Finisher<small>Core</small></div>
+      <ul>
+        <li><span>Plank</span><span>3 × 30–45s</span></li>
+        <li><span>Dead bugs, back flat on the floor</span><span>2 × 10/side</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FUEL -->
+  <section>
+    <div class="sechead"><h2>Outside the Gym</h2><span class="mono">Side quests</span></div>
+    <div class="fuel">
+      <div class="rv"><span class="mono">Protein</span><span class="stat">0.8–1g</span><ul><li>per lb of goal bodyweight, every day</li><li>Protein at every meal</li><li>Meat, eggs, Greek yogurt</li></ul></div>
+      <div class="rv"><span class="mono">Steps</span><span class="stat">8–10k</span><ul><li>every day, easiest fat burner there is</li><li>Don't skip the finishers</li><li>Eat a little under maintenance, no crash diets</li></ul></div>
+      <div class="rv"><span class="mono">Sleep</span><span class="stat">7–9h</span><ul><li>Muscle gets built while you sleep</li><li>Drink plenty of water</li><li>Mostly whole foods: rice, potatoes, fruit, veggies</li></ul></div>
+    </div>
+  </section>
+
+  <footer>
+    <span class="sig">KongQuest</span>
+    <span class="mono">Program 001 · Built for Kamria</span>
+  </footer>
+</div>
+
+<script>
+  const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target) } }),{threshold:.12});
+  document.querySelectorAll(".rv").forEach((el,i)=>{ el.style.transitionDelay = (i%4)*60+"ms"; io.observe(el) });
+</script>
+</body>
+</html>
