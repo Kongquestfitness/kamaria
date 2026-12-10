@@ -1,6 +1,6 @@
 # Kamria's Workout Plan · KongQuest
 
-**The mission:** look like Lara Croft. Tomb raiding optional.
+**The mission:** look like Lara Croft.
 
 Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rolling boulder. Kong's better version of Push / Pull / Legs (trust), 4 days a week in the gym.
 
