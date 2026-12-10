@@ -31,17 +31,23 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 | 5 | Seated Preacher Curls | 2 × 6–8 | All the way down, no bouncing. |
 | 6 | Chest Press | 2 × 6–8 | Machine. Push out, control it back. |
 
+**Cardio (optional, but highly recommended):** 25 min incline treadmill walk at incline 4. Fast enough to feel the burn, but not so fast you can't talk comfortably.
+
 ## 🔵 Pull: Back & Triceps
+
+> **Back day rule:** thumbs over the bar on every back exercise. Always.
 
 | # | Exercise | Sets × Reps | Tip |
 |---|----------|-------------|-----|
-| 1 | Lat Pulldown | 2 × 6–8 | Bar to upper chest. Work toward pull-ups. |
-| 2 | Seated Cable Row | 2 × 6–8 | Squeeze your shoulder blades. |
-| 3 | Single-Arm Dumbbell Row | 2 × 6–8/side | Pull to your hip. |
-| 4 | Face Pulls | 2 × 6–8 | Elbows high. |
-| 5 | Dumbbell Hammer Curl | 2 × 6–8 | Elbows still. |
-| 6 | 45° Back Extension | 2 × 6–8 | Squeeze your glutes to come up. |
+| 1 | Lat Pulldown | 2 × 6–8 | Sit normally, thumbs over the bar. Pull toward your chin, control it back up. |
+| 2 | Triceps Pushdowns | 2 × 6–8 | Cable slightly above your head, not all the way up. |
+| 3 | Rear Delt Flys | 2 × 6–8 | Lead with the elbows. |
+| 4 | Triceps Overhead Extensions | 2 × 6–8 | Full stretch, then lock out. |
+| 5 | Seated Rows | 2 × 6–8 | Squeeze your shoulder blades. |
+| 6 | Cable Lat Pullover | 2 × 6–8 | Arms slightly bent, pull toward your belly button, control it back up. |
+| 7 | Seated Upper Back Rows | 2 × 6–8 | Elbows wide, pull to upper chest. |
 
+**Cardio (optional, but highly recommended):** 25 min incline treadmill walk at incline 4. Fast enough to feel the burn, but not so fast you can't talk comfortably.
 
 ## 🟢 Legs: Glutes, Hamstrings & Quads
 
@@ -55,6 +61,8 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 | 6 | Hip Abduction (Machine) | 2 × 6–8 | Lean slightly forward. |
 | 7 | Standing Calf Raise | 2 × 6–8 | Pause at the top. |
 
+
+**Cardio (optional, but highly recommended):** 25 min incline treadmill walk at incline 4. Fast enough to feel the burn, but not so fast you can't talk comfortably.
 
 ---
 
