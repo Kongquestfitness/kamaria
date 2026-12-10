@@ -53,12 +53,12 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 
 | # | Exercise | Sets × Reps | Tip |
 |---|----------|-------------|-----|
-| 1 | Hip Thrust (Barbell or Smith Machine) | 2 × 6–8 | Squeeze hard at the top. |
-| 2 | Hack Squats | 2 × 6–8 | Feet low and not too wide for quads (higher feet = more glutes). |
-| 3 | Calf Raises | 2 × 6–8 | Dumbbells, incline Smith setup, or a calf machine. |
-| 4 | Leg Curls | 2 × 6–8 | Lower it slowly. |
-| 5 | Leg Extensions | 2 × 6–8 | Squeeze at the top. |
-| 6 | Hip Abduction | 2 × 6–8 | Lean slightly forward. |
+| 1 | Calf Raises | 2 × 6–8 | Dumbbells, incline Smith setup, or a calf machine. |
+| 2 | Hip Abduction | 2 × 6–8 | Lean slightly forward. |
+| 3 | Hip Thrust (Barbell or Smith Machine) | 2 × 6–8 | Squeeze hard at the top. |
+| 4 | Hack Squats | 2 × 6–8 | Feet low and not too wide for quads (higher feet = more glutes). |
+| 5 | Leg Curls | 2 × 6–8 | Lower it slowly. |
+| 6 | Leg Extensions | 2 × 6–8 | Squeeze at the top. |
 
 **No cardio on leg day.** Your legs will be too cooked.
 
