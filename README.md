@@ -49,20 +49,18 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 
 **Cardio (optional, but highly recommended):** 25 min incline treadmill walk at incline 4. Fast enough to feel the burn, but not so fast you can't talk comfortably.
 
-## 🟢 Legs: Glutes, Hamstrings & Quads
+## 🟢 Legs: Quads, Glutes & Hamstrings
 
 | # | Exercise | Sets × Reps | Tip |
 |---|----------|-------------|-----|
-| 1 | Barbell Hip Thrust | 2 × 6–8 | Hold the squeeze 1 sec at the top. |
-| 2 | Squat (Barbell or Goblet) | 2 × 6–8 | At least to parallel. |
-| 3 | Romanian Deadlift | 2 × 6–8 | Hips back, bar close. |
-| 4 | Walking Lunges (Dumbbells) | 2 × 6–8/leg | Long steps. |
-| 5 | Leg Curl (Machine) | 2 × 6–8 | Lower it slowly. |
-| 6 | Hip Abduction (Machine) | 2 × 6–8 | Lean slightly forward. |
-| 7 | Standing Calf Raise | 2 × 6–8 | Pause at the top. |
+| 1 | Hip Thrust (Barbell or Smith Machine) | 2 × 6–8 | Squeeze hard at the top. |
+| 2 | Hack Squats | 2 × 6–8 | Feet low and not too wide for quads (higher feet = more glutes). |
+| 3 | Calf Raises | 2 × 6–8 | Dumbbells, incline Smith setup, or a calf machine. |
+| 4 | Leg Curls | 2 × 6–8 | Lower it slowly. |
+| 5 | Leg Extensions | 2 × 6–8 | Squeeze at the top. |
+| 6 | Hip Abduction | 2 × 6–8 | Lean slightly forward. |
 
-
-**Cardio (optional, but highly recommended):** 25 min incline treadmill walk at incline 4. Fast enough to feel the burn, but not so fast you can't talk comfortably.
+**No cardio on leg day.** Your legs will be too cooked.
 
 ---
 
