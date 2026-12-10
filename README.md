@@ -2,7 +2,7 @@
 
 **The mission:** look like Lara Croft.
 
-Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rolling boulder. Kong's better version of Push / Pull / Legs (trust), 4 days a week in the gym.
+Strong shoulders, a defined back and real glutes from the lifting, plus 8–10k steps a day for the stamina to outrun a rolling boulder. Kong's better version of Push / Pull / Legs (trust), 4 days a week in the gym.
 
 **How to read the numbers:** `2 × 6–8` = **2 sets** (how many times you do the exercise) of **6–8 reps** (how many times you lift it each set).
 
