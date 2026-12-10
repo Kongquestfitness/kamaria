@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -121,6 +121,14 @@
   .mission .q{font-family:var(--display);font-style:italic;font-weight:600;font-size:clamp(44px,7.5vw,84px);line-height:.95;margin:10px 0 16px}
   .mission .why{font-size:16px;max-width:600px;opacity:.92}
   .mission .fine{font-family:var(--serif);font-style:italic;font-size:17px;margin-top:16px;color:#e2c3ad;border-top:1px solid #f4efe433;padding-top:12px}
+  .key{margin-top:28px;border:1px solid var(--rule);padding:22px 22px 18px;position:relative}
+  .key .mono{color:var(--wine)}
+  .key-row{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;margin-top:10px}
+  .key-ex{font-family:var(--display);font-weight:600;font-size:clamp(54px,9vw,88px);line-height:.9;color:var(--hot);white-space:nowrap}
+  .key-parts p{font-size:15px;padding:5px 0;border-bottom:1px dashed #16241d33}
+  .key-parts p:last-child{border:0}
+  .key-parts b{font-family:var(--display);font-size:22px;color:var(--wine);margin-right:4px}
+  @media (max-width:760px){.key-row{grid-template-columns:1fr;gap:6px}}
   footer{display:flex;justify-content:space-between;gap:12px;padding:40px 0 34px;flex-wrap:wrap}
   footer .sig{font-family:var(--serif);font-style:italic;font-size:24px;color:var(--hot)}
 
@@ -161,7 +169,7 @@
     <h1><span class="l"><span>The</span></span><span class="l"><span>Kamria</span></span><span class="l"><span>Program.</span></span></h1>
     <div class="dek">
       <p class="big">Objective: become Lara Croft. Tomb raiding optional.</p>
-      <p class="small">A Push / Pull / Legs split for the full gym. Four days a week, no fixed schedule. Just show up and do what's next. No excuses, Kamria.</p>
+      <p class="small">Kong's better version of Push / Pull / Legs (it's better, trust). Full gym. Four days a week, no fixed schedule. Just show up and do what's next. No excuses, Kamria.</p>
     </div>
     <div class="stamp"><div><b>4×</b><span class="mono">per week</span></div></div>
   </header>
@@ -183,7 +191,7 @@
   <section>
     <div class="sechead"><h2>The Rotation</h2><span class="mono">How it works</span></div>
     <nav class="cycle">
-      <a href="#push"><span class="mono">Day 01</span><b>Push</b><em>shoulders, chest, triceps</em></a>
+      <a href="#push"><span class="mono">Day 01</span><b>Push</b><em>chest, shoulders, biceps</em></a>
       <a href="#pull"><span class="mono">Day 02</span><b>Pull</b><em>back &amp; biceps</em></a>
       <a href="#legs"><span class="mono">Day 03</span><b>Legs</b><em>glutes, hams, quads</em></a>
     </nav>
@@ -195,29 +203,32 @@
       <div class="rule rv"><span class="num">R/05</span><p><strong>Beat last time.</strong> Hit the top of the rep range on every set, then add weight next session.</p></div>
       <div class="rule rv"><span class="num">R/06</span><p><strong>Last 2 reps should be hard.</strong> Leave about one in the tank. Log your weights in your Notes app.</p></div>
     </div>
+    <div class="key rv">
+      <span class="mono">How to read the numbers</span>
+      <div class="key-row">
+        <div class="key-ex">2 × 6–8</div>
+        <div class="key-parts">
+          <p><b>2</b> = sets. How many times you do the exercise.</p>
+          <p><b>6–8</b> = reps. How many times you lift it each set. Hit at least 6, stop by 8.</p>
+          <p><b>Rest</b> = how long you rest between sets.</p>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- PUSH -->
   <section class="day" id="push">
     <div class="day-top">
       <div class="day-num">01</div>
-      <div><h2>Push</h2><p class="targets">Shoulders, chest &amp; triceps. <span>Arms strong enough to climb out of any tomb.</span></p></div>
+      <div><h2>Push</h2><p class="targets">Chest, shoulders &amp; biceps. <span>Arms strong enough to climb out of any tomb.</span></p></div>
     </div>
     <ol class="lifts">
-      <li class="lift rv"><span class="lnum">01</span><div><div class="lname">Incline Dumbbell Press</div><p class="lcue">Bench at 30°. Lower slow, press up and slightly in.</p></div><div class="lsr">3 × 8–10<small>Rest 90s</small></div></li>
-      <li class="lift rv"><span class="lnum">02</span><div><div class="lname">Seated DB Shoulder Press</div><p class="lcue">Ribs down, don't arch your back.</p></div><div class="lsr">3 × 8–10<small>Rest 90s</small></div></li>
-      <li class="lift rv"><span class="lnum">03</span><div><div class="lname">Cable Lateral Raise</div><p class="lcue">Lead with the elbow up to shoulder height. Light weight, no swinging.</p></div><div class="lsr">3 × 12–15<small>Rest 60s</small></div></li>
-      <li class="lift rv"><span class="lnum">04</span><div><div class="lname">Push-Ups</div><p class="lcue">As many clean reps as you can. Body in one straight line.</p></div><div class="lsr">3 × max<small>Rest 60s</small></div></li>
-      <li class="lift rv"><span class="lnum">05</span><div><div class="lname">Rope Triceps Pushdown</div><p class="lcue">Elbows pinned to your sides. Split the rope at the bottom.</p></div><div class="lsr">3 × 10–12<small>Rest 60s</small></div></li>
-      <li class="lift rv"><span class="lnum">06</span><div><div class="lname">Overhead Cable Extension</div><p class="lcue">Face away from the cable and get a full stretch behind your head.</p></div><div class="lsr">2 × 12–15<small>Rest 60s</small></div></li>
+      <li class="lift rv"><span class="lnum">01</span><div><div class="lname">Incline Smith Machine Press</div><p class="lcue">Or swap for an incline dumbbell bench press. Bench at 30°, lower slow to the upper chest, press up.</p></div><div class="lsr">2 × 6–8<small>Rest 2m</small></div></li>
+      <li class="lift rv"><span class="lnum">02</span><div><div class="lname">Cable Lateral Raise</div><p class="lcue">Lead with the elbow up to shoulder height. No swinging, Lara.</p></div><div class="lsr">2 × 6–8<small>Rest 90s</small></div></li>
+      <li class="lift rv"><span class="lnum">03</span><div><div class="lname">Cable Curls</div><p class="lcue">Elbows pinned at your sides. Squeeze at the top, lower slow.</p></div><div class="lsr">2 × 6–8<small>Rest 90s</small></div></li>
+      <li class="lift rv"><span class="lnum">04</span><div><div class="lname">Chest Flys</div><p class="lcue">Machine or cables. Slight bend in the elbows, big stretch, hug the tree.</p></div><div class="lsr">2 × 6–8<small>Rest 90s</small></div></li>
+      <li class="lift rv"><span class="lnum">05</span><div><div class="lname">Seated Preacher Curls</div><p class="lcue">Arms flat on the pad. All the way down, no bouncing out of the bottom.</p></div><div class="lsr">2 × 6–8<small>Rest 90s</small></div></li>
     </ol>
-    <div class="finisher rv">
-      <div class="tag">Finisher<small>Core + conditioning</small></div>
-      <ul>
-        <li><span>Hanging knee raises</span><span>3 × 10–12</span></li>
-        <li><span>Incline treadmill walk, no rails</span><span>10 min</span></li>
-      </ul>
-    </div>
   </section>
 
   <!-- PULL -->
@@ -234,13 +245,6 @@
       <li class="lift rv"><span class="lnum">05</span><div><div class="lname">DB Hammer Curl</div><p class="lcue">Palms face each other, elbows still.</p></div><div class="lsr">3 × 10–12<small>Rest 60s</small></div></li>
       <li class="lift rv"><span class="lnum">06</span><div><div class="lname">45° Back Extension</div><p class="lcue">Squeeze your glutes to come up. Hold a plate once it gets easy.</p></div><div class="lsr">2 × 12–15<small>Rest 60s</small></div></li>
     </ol>
-    <div class="finisher rv">
-      <div class="tag">Finisher<small>Grip + intervals</small></div>
-      <ul>
-        <li><span>Farmer carries, heavy, walk tall</span><span>3 × 40 m</span></li>
-        <li><span>Rower sprints: 20s all-out (boulder behind you) / 40s easy</span><span>8 rounds</span></li>
-      </ul>
-    </div>
   </section>
 
   <!-- LEGS -->
@@ -258,13 +262,6 @@
       <li class="lift rv"><span class="lnum">06</span><div><div class="lname">Hip Abduction Machine</div><p class="lcue">Lean slightly forward to hit the upper glutes.</p></div><div class="lsr">2 × 15–20<small>Rest 45s</small></div></li>
       <li class="lift rv"><span class="lnum">07</span><div><div class="lname">Standing Calf Raise</div><p class="lcue">Full stretch at the bottom, pause at the top.</p></div><div class="lsr">3 × 12–15<small>Rest 45s</small></div></li>
     </ol>
-    <div class="finisher rv">
-      <div class="tag">Finisher<small>Core</small></div>
-      <ul>
-        <li><span>Plank</span><span>3 × 30–45s</span></li>
-        <li><span>Dead bugs, back flat on the floor</span><span>2 × 10/side</span></li>
-      </ul>
-    </div>
   </section>
 
   <!-- FUEL -->
@@ -272,7 +269,7 @@
     <div class="sechead"><h2>Outside the Gym</h2><span class="mono">Side quests</span></div>
     <div class="fuel">
       <div class="rv"><span class="mono">Protein</span><span class="stat">0.8–1g</span><ul><li>per lb of goal bodyweight, every day</li><li>Protein at every meal</li><li>Meat, eggs, Greek yogurt</li></ul></div>
-      <div class="rv"><span class="mono">Steps</span><span class="stat">8–10k</span><ul><li>every day, easiest fat burner there is</li><li>Don't skip the finishers</li><li>Eat a little under maintenance, no crash diets</li></ul></div>
+      <div class="rv"><span class="mono">Steps</span><span class="stat">8–10k</span><ul><li>every day, easiest fat burner there is</li><li>Eat a little under maintenance, no crash diets</li></ul></div>
       <div class="rv"><span class="mono">Sleep</span><span class="stat">7–9h</span><ul><li>Muscle gets built while you sleep</li><li>Drink plenty of water</li><li>Mostly whole foods: rice, potatoes, fruit, veggies</li></ul></div>
     </div>
   </section>

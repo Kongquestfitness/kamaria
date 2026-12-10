@@ -2,7 +2,9 @@
 
 **The mission:** look like Lara Croft. Tomb raiding optional.
 
-Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rolling boulder. A Push / Pull / Legs split, 4 days a week in the gym.
+Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rolling boulder. Kong's better version of Push / Pull / Legs (trust), 4 days a week in the gym.
+
+**How to read the numbers:** `2 × 6–8` = **2 sets** (how many times you do the exercise) of **6–8 reps** (how many times you lift it each set).
 
 ## How it works
 
@@ -16,18 +18,15 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 
 ---
 
-## 🟠 Push: Shoulders, Chest & Triceps
+## 🟠 Push: Chest, Shoulders & Biceps
 
 | # | Exercise | Sets × Reps | Tip |
 |---|----------|-------------|-----|
-| 1 | Incline Dumbbell Press | 3 × 8–10 | Bench at 30°. Lower slow. |
-| 2 | Seated Dumbbell Shoulder Press | 3 × 8–10 | Ribs down, don't arch. |
-| 3 | Cable Lateral Raise | 3 × 12–15 | Light weight, no swinging. |
-| 4 | Push-Ups | 3 × max | Body in a straight line. |
-| 5 | Rope Triceps Pushdown | 3 × 10–12 | Elbows pinned to your sides. |
-| 6 | Overhead Cable Triceps Extension | 2 × 12–15 | Full stretch behind your head. |
-
-**Finisher:** Hanging knee raises 3 × 10–12, then a 10 min steep incline treadmill walk.
+| 1 | Incline Smith Machine Press (or incline DB bench press) | 2 × 6–8 | Bench at 30°. Lower slow. |
+| 2 | Cable Lateral Raise | 2 × 6–8 | Lead with the elbow, no swinging. |
+| 3 | Cable Curls | 2 × 6–8 | Elbows pinned, lower slow. |
+| 4 | Chest Flys | 2 × 6–8 | Slight elbow bend, big stretch. |
+| 5 | Seated Preacher Curls | 2 × 6–8 | All the way down, no bouncing. |
 
 ## 🔵 Pull: Back & Biceps
 
@@ -40,7 +39,6 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 | 5 | Dumbbell Hammer Curl | 3 × 10–12 | Elbows still. |
 | 6 | 45° Back Extension | 2 × 12–15 | Squeeze your glutes to come up. |
 
-**Finisher:** Farmer carries 3 × 40 m, then rower sprints for 8 rounds (20 sec all-out, 40 sec easy).
 
 ## 🟢 Legs: Glutes, Hamstrings & Quads
 
@@ -54,7 +52,6 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 | 6 | Hip Abduction (Machine) | 2 × 15–20 | Lean slightly forward. |
 | 7 | Standing Calf Raise | 3 × 12–15 | Pause at the top. |
 
-**Finisher:** Plank 3 × 30–45 sec, then dead bugs 2 × 10 each side.
 
 ---
 
@@ -67,7 +64,6 @@ Strong shoulders, a defined back, real glutes, and enough cardio to outrun a rol
 - Write your weights down in your Notes app.
 
 **Burn the fat**
-- Don't skip the finishers.
 - Get 8–10k steps a day.
 - Eat a little under maintenance, not a crash diet.
 
